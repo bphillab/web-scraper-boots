@@ -1,0 +1,26 @@
+{
+  "name": "web-scraper-boots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "web scraping",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx ./src/index.ts",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^28.0.0",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  },
+  "dependencies": {
+    "jsdom": "^29.0.0",
+    "p-limit": "^7.3.0"
+  }
+}
